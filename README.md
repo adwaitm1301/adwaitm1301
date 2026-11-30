@@ -1,50 +1,51 @@
-<h1 align="center">Adwait M.</h1>
+# Hi, I'm Adwait
 
-<p align="center">
-  <b>Computer Science undergraduate at BITS Pilani · Class of 2029</b><br>
-  Seeking research-focused internships in machine learning and software engineering
-</p>
+**CS undergraduate at BITS Pilani (2029) · Seeking research-focused ML and software internships**
 
-<p align="center">
-  <a href="https://adwait.site"><img src="https://img.shields.io/badge/Website-adwait.site-111111?style=flat-square" alt="Website"></a>
-  <a href="https://linkedin.com/in/adwaitm1301"><img src="https://img.shields.io/badge/LinkedIn-adwaitm1301-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+I build things to understand how machines learn and how markets move.
 
----
+[![Website](https://img.shields.io/badge/adwait.site-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://adwait.site)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adwaitm1301)
 
-I build things to understand how machines learn and how markets move, with a growing interest in quantitative finance and product management.
+## Open Source
 
-### Selected Projects
+Merged Python contributions:
 
-**AntarYatra** · Mental health platform<br>
-Designed, built, deployed and grew it on my own, with no marketing budget.<br>
-`React` `Node.js` `PostgreSQL` `Python`
+| Project | What I changed |
+| :--- | :--- |
+| **[openai/whisper](https://github.com/openai/whisper/pull/2815)** | Added a JSONL output format that writes one JSON object per transcript segment |
+| **[book-to-skill](https://github.com/virgiliojr94/book-to-skill/pull/88)** | Reduced false chapter detections from lowercase Roman numerals, with tests |
+| **[book-to-skill](https://github.com/virgiliojr94/book-to-skill/pull/89)** | Made the CLI warn on unknown flags instead of silently ignoring them, with tests |
 
-**[argue-back](https://github.com/adwaitm1301/argue-back)** · Chrome extension · [Website](https://argue-back.vercel.app)<br>
-Audits AI chat answers in place, separating what the model knows, infers and guesses, without regenerating the answer.<br>
-`TypeScript`
+## Projects
 
-### Experience
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/adwaitm1301/argue-back">argue-back</a></h3>
+      <p>Chrome extension that audits AI chat answers in place, separating what the model knows, infers and guesses.</p>
+      <p><code>TypeScript</code> · <a href="https://argue-back.vercel.app">Website</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>AntarYatra</h3>
+      <p>Mental health platform I designed, built, deployed and grew on my own. Now discontinued.</p>
+      <p><code>React</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Python</code></p>
+    </td>
+  </tr>
+</table>
 
-**Venture Research, SH1P**<br>
-Evaluating early stage pitches.
+**In progress:** a backtesting engine for trading strategies, and a CNN that classifies music genres from spectrograms.
 
-### Currently Building
+## Experience
 
-- A backtesting engine for trading strategies
-- A CNN that classifies music genres from spectrograms
+**Venture Research · SH1P**: evaluating early stage pitches.
 
-### Open Source
+## Toolbox
 
-- **[bitchat](https://github.com/permissionlesstech/bitchat/pull/1561)** (Swift): refactored a Keychain access gate for compiler-checked thread safety, with tests. Merged.
-- **Documentation fixes** merged in [Vue](https://github.com/vuejs/docs/pull/3495), [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector/pull/1128), [OpenAI codex-security](https://github.com/openai/codex-security/pull/2666), [voicebox](https://github.com/jamiepine/voicebox/pull/1285) and [claude-swap](https://github.com/realiti4/claude-swap/pull/586).
-
-### Skills
-
-**Languages:** Python, C++, TypeScript<br>
-**ML and web:** PyTorch, React, Node.js, PostgreSQL<br>
-**Practising:** Data structures, algorithms and competitive programming
-
----
-
-<p align="center">Open to internships and research collaborations. Reach me on <a href="https://linkedin.com/in/adwaitm1301">LinkedIn</a>.</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
