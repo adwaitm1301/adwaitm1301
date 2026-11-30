@@ -1,73 +1,63 @@
-# Adwait M.
+<h1 align="center">Adwait M.</h1>
 
-Second year CS at BITS Pilani, graduating 2029. Most of my time goes into two questions I can't shake: how machines actually learn, and how markets actually move. I don't get very far reading about either one, so I build things instead and see what falls over.
+<p align="center">
+  Computer Science undergraduate at BITS Pilani · Class of 2029<br>
+  Interested in machine learning, markets and building products
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-adwaitm1301-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/adwaitm1301)
-[![Email](https://img.shields.io/badge/Email-adwait.m.1301%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:adwait.m.1301@gmail.com)
-
----
-
-## who i am
-
-At 18 I built and shipped a product on my own, front to back, with nobody to hand the hard parts to. It grew entirely on its own with no marketing behind it. That taught me more about what people actually need than any amount of planning would have.
-
-These days I do venture research at SH1P, which mostly means reading a lot of early stage pitches and trying to work out which ones are real.
+<p align="center">
+  <a href="https://adwait.site"><img src="https://img.shields.io/badge/Website-adwait.site-111111?style=flat-square" alt="Website"></a>
+  <a href="https://linkedin.com/in/adwaitm1301"><img src="https://img.shields.io/badge/LinkedIn-adwaitm1301-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
 ---
 
-## what i'm on right now
+### About
 
-**Learning** &nbsp;·&nbsp; DSA and competitive programming in C++. Slow, unglamorous, worth it.
+I want to understand how machines learn and how markets move, and I learn best by building things and seeing where they break. I currently do venture research at SH1P, evaluating early stage pitches.
 
-**Building** &nbsp;·&nbsp; A backtesting engine for trading strategies, and a CNN that classifies music genres from spectrograms.
+### Projects
 
-**Chasing** &nbsp;·&nbsp; A better sense of what separates a real idea from one that only sounds like one.
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **AntarYatra** | A mental health platform I designed, built, deployed and grew on my own, with no marketing budget. | React, Node.js, PostgreSQL, Python |
+| [**argue-back**](https://github.com/adwaitm1301/argue-back) ([site](https://argue-back.vercel.app)) | A Chrome extension that audits AI chat answers in place, separating what the model knows, infers and guesses. | TypeScript |
 
----
+### Currently
 
-## things i've built
+- **Building:** a backtesting engine for trading strategies, and a CNN that classifies music genres from spectrograms
+- **Learning:** data structures, algorithms and competitive programming in C++
 
-**AntarYatra** &nbsp;·&nbsp; A mental health platform I designed, built, deployed and grew by myself. No team, no budget, no marketing spend. Everything it got, it got organically.
-<sub>React · Node · PostgreSQL · Python</sub>
+### Open Source
 
+| Repository | Contribution |
+| :--- | :--- |
+| [bitchat](https://github.com/permissionlesstech/bitchat/pull/1561) | Concurrency safety refactor with tests (Swift) |
+| [OpenAI codex-security](https://github.com/openai/codex-security/pull/2666) | Documentation |
+| [Vue docs](https://github.com/vuejs/docs/pull/3495) | Documentation |
+| [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector/pull/1128) | Documentation |
+| [voicebox](https://github.com/jamiepine/voicebox/pull/1285) | Documentation |
+| [claude-swap](https://github.com/realiti4/claude-swap/pull/586) | Documentation |
 
----
+### Tech Stack
 
-## stack
-
+**Languages**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**Frameworks and databases**<br>
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+### Questions I'm Thinking About
+
+- Can you tell a good founder from a lucky one before the outcome is known?
+- Why do some models generalise while structurally similar ones just memorise?
+- Are careful thinking and fast shipping really in tension?
 
 ---
 
-## how i work
-
-I think for a long time before I start. Longer than I should, probably. Once I do start, I learn by messing with things rather than reading documentation front to back, which means I break a lot and then find out why.
-
-I work best on my own. That's a preference and also a limitation, and I know which one it is. I'm slowly getting better at building things with other people instead of around them.
-
-The thing that annoys me most is people who talk about work instead of doing it.
-
----
-
-## currently thinking about
-
-Whether you can tell a good founder from a lucky one before the outcome is known.
-
-Why some models generalise and structurally similar ones just memorise.
-
-Whether thinking carefully and shipping quickly are actually in tension, or whether I've just been telling myself they are.
-
----
-
-## say something
-
-If you've got a problem that's actually interesting, or you think I'm wrong about something above, my inbox is open. I answer people who have clearly thought about what they're writing.
+<p align="center">Working on an interesting problem? Message me on <a href="https://linkedin.com/in/adwaitm1301">LinkedIn</a>.</p>
