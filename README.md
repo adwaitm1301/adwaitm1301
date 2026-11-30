@@ -1,8 +1,8 @@
 <h1 align="center">Adwait M.</h1>
 
 <p align="center">
-  Computer Science undergraduate at BITS Pilani · Class of 2029<br>
-  Interested in machine learning, markets and building products
+  <b>Computer Science undergraduate at BITS Pilani · Class of 2029</b><br>
+  Seeking research-focused internships in machine learning and software engineering
 </p>
 
 <p align="center">
@@ -12,52 +12,39 @@
 
 ---
 
-### About
+I build things to understand how machines learn and how markets move, with a growing interest in quantitative finance and product management.
 
-I want to understand how machines learn and how markets move, and I learn best by building things and seeing where they break. I currently do venture research at SH1P, evaluating early stage pitches.
+### Selected Projects
 
-### Projects
+**AntarYatra** · Mental health platform<br>
+Designed, built, deployed and grew it on my own, with no marketing budget.<br>
+`React` `Node.js` `PostgreSQL` `Python`
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **AntarYatra** | A mental health platform I designed, built, deployed and grew on my own, with no marketing budget. | React, Node.js, PostgreSQL, Python |
-| [**argue-back**](https://github.com/adwaitm1301/argue-back) ([site](https://argue-back.vercel.app)) | A Chrome extension that audits AI chat answers in place, separating what the model knows, infers and guesses. | TypeScript |
+**[argue-back](https://github.com/adwaitm1301/argue-back)** · Chrome extension · [Website](https://argue-back.vercel.app)<br>
+Audits AI chat answers in place, separating what the model knows, infers and guesses, without regenerating the answer.<br>
+`TypeScript`
 
-### Currently
+### Experience
 
-- **Building:** a backtesting engine for trading strategies, and a CNN that classifies music genres from spectrograms
-- **Learning:** data structures, algorithms and competitive programming in C++
+**Venture Research, SH1P**<br>
+Evaluating early stage pitches.
+
+### Currently Building
+
+- A backtesting engine for trading strategies
+- A CNN that classifies music genres from spectrograms
 
 ### Open Source
 
-| Repository | Contribution |
-| :--- | :--- |
-| [bitchat](https://github.com/permissionlesstech/bitchat/pull/1561) | Concurrency safety refactor with tests (Swift) |
-| [OpenAI codex-security](https://github.com/openai/codex-security/pull/2666) | Documentation |
-| [Vue docs](https://github.com/vuejs/docs/pull/3495) | Documentation |
-| [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector/pull/1128) | Documentation |
-| [voicebox](https://github.com/jamiepine/voicebox/pull/1285) | Documentation |
-| [claude-swap](https://github.com/realiti4/claude-swap/pull/586) | Documentation |
+- **[bitchat](https://github.com/permissionlesstech/bitchat/pull/1561)** (Swift): refactored a Keychain access gate for compiler-checked thread safety, with tests. Merged.
+- **Documentation fixes** merged in [Vue](https://github.com/vuejs/docs/pull/3495), [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector/pull/1128), [OpenAI codex-security](https://github.com/openai/codex-security/pull/2666), [voicebox](https://github.com/jamiepine/voicebox/pull/1285) and [claude-swap](https://github.com/realiti4/claude-swap/pull/586).
 
-### Tech Stack
+### Skills
 
-**Languages**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-**Frameworks and databases**<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-### Questions I'm Thinking About
-
-- Can you tell a good founder from a lucky one before the outcome is known?
-- Why do some models generalise while structurally similar ones just memorise?
-- Are careful thinking and fast shipping really in tension?
+**Languages:** Python, C++, TypeScript<br>
+**ML and web:** PyTorch, React, Node.js, PostgreSQL<br>
+**Practising:** Data structures, algorithms and competitive programming
 
 ---
 
-<p align="center">Working on an interesting problem? Message me on <a href="https://linkedin.com/in/adwaitm1301">LinkedIn</a>.</p>
+<p align="center">Open to internships and research collaborations. Reach me on <a href="https://linkedin.com/in/adwaitm1301">LinkedIn</a>.</p>
