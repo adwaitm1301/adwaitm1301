@@ -14,6 +14,7 @@ Merged Python contributions:
 | Project | What I changed |
 | :--- | :--- |
 | **[openai/whisper](https://github.com/openai/whisper/pull/2815)** | Added a JSONL output format that writes one JSON object per transcript segment |
+| **[ffn](https://github.com/pmorissette/ffn/pull/472)** | Fixed win-rate statistics that counted months and years with no data as losses, with tests |
 | **[book-to-skill](https://github.com/virgiliojr94/book-to-skill/pull/88)** | Reduced false chapter detections from lowercase Roman numerals, with tests |
 | **[book-to-skill](https://github.com/virgiliojr94/book-to-skill/pull/89)** | Made the CLI warn on unknown flags instead of silently ignoring them, with tests |
 
