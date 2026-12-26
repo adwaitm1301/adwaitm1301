@@ -1,53 +1,23 @@
-# Hi, I'm Adwait
+<img src="assets/sketch.svg" width="100%" alt="Doodles by way of hello: I'm Adwait, CS student at BITS Pilani (class of 2029). A rollercoaster shaped like a price chart, a robot calling a cat a dog, and someone chasing a bug.">
 
-**CS undergraduate at BITS Pilani (2029) · Seeking research-focused ML and software internships**
+I like figuring out how machines learn and how markets move, mostly by building something and seeing where it breaks. I'm looking for ML or software internships with a research side to them.
 
-I build things to understand how machines learn and how markets move.
+### Things I've made
 
-[![Website](https://img.shields.io/badge/adwait.site-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://adwait.site)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adwaitm1301)
+- [argue-back](https://github.com/adwaitm1301/argue-back): a Chrome extension that marks which parts of an AI answer are known, inferred or guessed
+- AntarYatra: a mental health platform I built and ran on my own. It's shut down now
+- [cooperation-arena](https://github.com/adwaitm1301/cooperation-arena): prisoner's dilemma strategies competing and evolving, in plain Java
+- [loophole-finder](https://github.com/adwaitm1301/loophole-finder): looking for gaps in LLM-written policy rules with Z3. Early days, no results yet
 
-## Open Source
+Right now I'm working on a backtesting engine for trading strategies. I also look at early-stage pitches at SH1P.
 
-Merged Python contributions:
+### Fixes in other people's code
 
-| Project | What I changed |
-| :--- | :--- |
-| **[apache/superset](https://github.com/apache/superset/pull/46848)** | Fixed Postgres time filters on text columns that store dates, by parsing them with the column's date format, with tests |
-| **[openai/whisper](https://github.com/openai/whisper/pull/2815)** | Added a JSONL output format that writes one JSON object per transcript segment |
-| **[ffn](https://github.com/pmorissette/ffn/pull/472)** | Fixed win-rate statistics that counted months and years with no data as losses, with tests |
-| **[book-to-skill](https://github.com/virgiliojr94/book-to-skill/pull/88)** | Reduced false chapter detections from lowercase Roman numerals, with tests |
+- [Superset](https://github.com/apache/superset/pull/46848): time filters on Postgres now work when the dates are stored as text (co-authored)
+- [Whisper](https://github.com/openai/whisper/pull/2815): added JSONL output
+- [ffn](https://github.com/pmorissette/ffn/pull/472): months with no data were being counted as losses
+- [book-to-skill](https://github.com/virgiliojr94/book-to-skill/pull/88): stray Roman numerals were being read as chapters
 
-## Projects
+I mostly write Python, C++ and Java.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/adwaitm1301/argue-back">argue-back</a></h3>
-      <p>Chrome extension that audits AI chat answers in place, separating what the model knows, infers and guesses.</p>
-      <p><code>TypeScript</code> · <a href="https://argue-back.vercel.app">Website</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>AntarYatra</h3>
-      <p>Mental health platform I designed, built, deployed and grew on my own. Now discontinued.</p>
-      <p><code>React</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Python</code></p>
-    </td>
-  </tr>
-</table>
-
-**In progress:** a backtesting engine for trading strategies, and a CNN that classifies music genres from spectrograms.
-
-## Experience
-
-**Venture Research · SH1P**: evaluating early stage pitches.
-
-## Toolbox
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+[adwait.site](https://adwait.site) · [LinkedIn](https://linkedin.com/in/adwaitm1301)
