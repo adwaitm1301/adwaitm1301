@@ -4,12 +4,11 @@ I like figuring out how machines learn and how markets move, mostly by building 
 
 ### Things I've made
 
-- [argue-back](https://github.com/adwaitm1301/argue-back): a Chrome extension that marks which parts of an AI answer are known, inferred or guessed
-- AntarYatra: a mental health platform I built and ran on my own. It's shut down now
-- [cooperation-arena](https://github.com/adwaitm1301/cooperation-arena): prisoner's dilemma strategies competing and evolving, in plain Java
-- [loophole-finder](https://github.com/adwaitm1301/loophole-finder): looking for gaps in LLM-written policy rules with Z3. Early days, no results yet
-
-Right now I'm working on a backtesting engine for trading strategies. I also look at early-stage pitches at SH1P.
+- [loophole-finder](https://github.com/adwaitm1301/loophole-finder): uses the Z3 solver to find what AI-written policy logic wrongly allows. In a small first test it closed the loopholes in two of three airline rules; the third is still too strict
+- [cooperation-arena](https://github.com/adwaitm1301/cooperation-arena): prisoner's dilemma strategies competing and evolving, in plain Java. With 5% of moves flipped by mistake, TitForTat survived in 88.2% of 500 runs
+- [argue-back](https://github.com/adwaitm1301/argue-back): a Chrome extension, built for an event, that labels each sentence of an AI answer as known, inferred or guessed (by a model's own estimate)
+- [grokking-efficiency](https://github.com/adwaitm1301/grokking-efficiency): rebuilding a study on models that memorise first and understand later. First run memorised its training sums but hasn't generalised
+- [self-healing-nca](https://github.com/adwaitm1301/self-healing-nca): a small PyTorch model meant to grow a picture and repair it. Written, not trained yet
 
 ### Fixes in other people's code
 
